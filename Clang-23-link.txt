@@ -1,1 +1,1 @@
-https://github.com/Bouteillepleine/Clang/releases/download/23.1.6-20261130-17-release/Clang-23.1.6-20261130.tar.gz
+https://github.com/malkist02/Clang/releases/download/23.1.7-20261211-release/Clang-23.1.7-20261211.tar.gz
