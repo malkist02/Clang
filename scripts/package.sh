@@ -32,7 +32,7 @@ name="Clang-$ver-$date"
     echo "* Compiled Based : https://github.com/llvm/llvm-project/commit/$(sed -n 's/^llvm: //p' "$p/share/zyc/build-info.txt")"
     echo
     echo '```'
-    cat "$p/share/zyc/build-info.txt"
+    cat "$p/share/malkist/build-info.txt"
     echo '```'
 } >"$p/README.md"
 
