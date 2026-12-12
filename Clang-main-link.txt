@@ -1,1 +1,1 @@
-https://github.com/Bouteillepleine/Clang/releases/download/24.0.0git-20261130-19-release/Clang-24.0.0git-20261130.tar.gz
+https://github.com/malkist02/Clang/releases/download/24.0.0git-20261130-19-release/Clang-24.0.0git-20261130.tar.gz
