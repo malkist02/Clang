@@ -54,7 +54,7 @@ env:
 
 jobs:
   prep:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     outputs:
       skip: ${{ steps.r.outputs.skip }}
       sha: ${{ steps.r.outputs.sha }}
@@ -138,7 +138,7 @@ jobs:
   stage1:
     needs: prep
     if: needs.prep.outputs.skip != 'true'
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
@@ -227,7 +227,7 @@ jobs:
   binutils:
     needs: prep
     if: needs.prep.outputs.skip != 'true' && needs.prep.outputs.binutils == 'true'
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -321,7 +321,7 @@ jobs:
   bolt:
     needs: [prep, final]
     if: needs.prep.outputs.bolt == 'true'
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
